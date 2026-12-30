@@ -11,4 +11,4 @@ Data science and exploratory analysis project on airline passenger data (`task2.
 - Jupyter Notebook
 
 ## Dataset
-- Add the dataset source/link here (or note if the CSV wasn't uploaded due to size).
+- https://drive.google.com/file/d/1FHLYMzsjAyOe7ktZZ2R1xikuUsEOSp-C/view?usp=sharing
